@@ -1,0 +1,101 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish]{babel}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs,tabularx}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\cod}[1]{\texttt{#1}}
+\newcommand{\req}[1]{\textbf{[#1]}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\title{Proyecto: CPU multiciclo S-MIPS en Logisim Evolution\\[2pt]
+\large Anexo: segunda convocatoria}
+\author{Arquitectura de Computadoras --- Curso 2026--2027}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+
+En la segunda convocatoria se entrega la CPU de la orientación funcionando completa, con todos sus
+requisitos (\req{R1}--\req{R23}), y se le añade una caché de instrucciones y datos. La placa, los
+pines de la CPU, las herramientas y la forma de entrega no cambian. Los requisitos nuevos se numeran
+\req{C1}, \req{C2}, \ldots
+
+\section*{La caché}
+
+Caché unificada (búsqueda de instrucciones y lecturas de \cod{lw}, \cod{lb} y \cod{lbu}), de
+correspondencia directa y de solo lectura, con 8 líneas de una palabra. Cada línea guarda un bit de
+validez $V$, una etiqueta de 9 bits y un dato de 32 bits. Para una dirección $d$, el índice (la línea)
+es $d[4{:}2]$ y la etiqueta es $d[13{:}5]$.
+
+\begin{description}[leftmargin=2.2em,style=nextline,itemsep=3pt,font=\normalfont]
+  \item[\req{C1}] \textbf{Acierto.} Una lectura de $d$ acierta si la línea $d[4{:}2]$ tiene $V = 1$
+  y etiqueta $d[13{:}5]$. La palabra se toma entonces de la línea.
+  \item[\req{C2}] \textbf{Fallo.} Si la lectura falla, la línea $d[4{:}2]$ se rellena con la palabra
+  de memoria de $d$, que llega por \cod{MEM\_RDATA}, con etiqueta $d[13{:}5]$ y $V = 1$.
+  \item[\req{C3}] \textbf{Escritura.} \cod{sw} y \cod{sb} escriben en memoria como antes. En ese mismo
+  ciclo, si la línea $d[4{:}2]$ tiene $V = 1$ y etiqueta $d[13{:}5]$, se pone $V = 0$. Una escritura
+  nunca rellena una línea.
+  \item[\req{C4}] \textbf{Reset.} Mientras \cod{RESET} $= 1$, las 8 líneas tienen $V = 0$.
+\end{description}
+
+\section*{El subcircuito \texttt{Cache}}
+
+\begin{description}[leftmargin=2.2em,style=nextline,itemsep=3pt,font=\normalfont]
+  \item[\req{C5}] \begin{minipage}[t]{\linewidth}La caché se implementa en un subcircuito \cod{Cache} dentro de \cod{Datapath}, con
+  estos pines:
+
+  \begin{tabularx}{\linewidth}{@{}llcX@{}}
+  \toprule
+  Pin & Sentido & Ancho & Significado \\
+  \midrule
+  \cod{CLK}, \cod{RESET} & entrada & 1 & Reloj y reset de la CPU. \\
+  \cod{ADDR} & entrada & 32 & Dirección del acceso (la misma señal que \cod{MEM\_ADDR}). \\
+  \cod{MEM\_RDATA} & entrada & 32 & Palabra leída de la memoria. \\
+  \cod{FILL} & entrada & 1 & En el flanco, rellenar la línea de \cod{ADDR} (\req{C2}). \\
+  \cod{INVAL} & entrada & 1 & En el flanco, invalidar la línea de \cod{ADDR} si acierta (\req{C3}). \\
+  \cod{HIT} & salida & 1 & Combinacional: \cod{ADDR} acierta (\req{C1}). \\
+  \cod{DATA} & salida & 32 & Combinacional: dato de la línea \cod{ADDR[4:2]}. \\
+  \bottomrule
+  \end{tabularx}\end{minipage}
+
+  \item[\req{C6}] \cod{Cache} se construye con componentes de Logisim (registros o biestables,
+  decodificadores, multiplexores, comparadores y puertas), sin VHDL y sin RAM ni ROM. El comparador de
+  etiquetas no cuenta como sumador a efectos de \req{R14}.
+\end{description}
+
+\section*{Integración con la CPU}
+
+\begin{description}[leftmargin=2.2em,style=nextline,itemsep=3pt,font=\normalfont]
+  \item[\req{C7}] El IR y el registro que guarda la palabra leída por \cod{lw}/\cod{lb}/\cod{lbu} se
+  cargan siempre desde \cod{DATA}, y solo en un ciclo con \cod{HIT} $= 1$. Ningún registro de la CPU
+  se carga directamente desde \cod{MEM\_RDATA}.
+  \item[\req{C8}] La unidad de control activa \cod{FILL} en los ciclos de lectura con \cod{HIT} $= 0$,
+  e \cod{INVAL} en el ciclo de escritura de \cod{sw}/\cod{sb} (junto con \cod{MEM\_WE}). Mientras
+  espera un acierto, la dirección se mantiene y no se escribe ningún registro.
+\end{description}
+
+Con \req{C7}, un fallo cuesta al menos un ciclo más que un acierto: en el primer ciclo se rellena la
+línea y en el siguiente la lectura acierta. Como la memoria de la placa responde en el mismo ciclo, la
+caché no acelera la CPU; ese ciclo adicional representa la penalización por fallo de una memoria real.
+
+\section*{Pruebas e informe}
+
+\begin{description}[leftmargin=2.2em,style=nextline,itemsep=3pt,font=\normalfont]
+  \item[\req{C9}] \cod{tests/} incluye uno o más programas \cod{cache*.asm}, con las condiciones de
+  \req{R21}, que comprueben: lecturas repetidas de una palabra; dos palabras con el mismo índice y
+  distinta etiqueta leídas alternadamente; un dato que comparte línea con una instrucción del bucle que
+  lo lee; y una palabra leída, modificada con \cod{sw} (y en otro caso con \cod{sb}) y vuelta a leer.
+  \item[\req{C10}] El informe añade el diagrama de \cod{Cache}, los cambios en la máquina de estados
+  (en qué estados y condiciones se activan \cod{FILL} e \cod{INVAL}) y los ciclos de cada clase de
+  instrucción con acierto y con fallo.
+\end{description}
+
+\end{document}
