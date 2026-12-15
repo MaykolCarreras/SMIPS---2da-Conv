@@ -13,7 +13,15 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parent.parent
-MARS = os.environ.get('MARS_JAR', str(Path.home()/'Apps/mars/Mars4_5.jar'))
+
+
+def buscar_mars():
+    candidatos = [Path.home()/'Apps/mars/Mars4_5.jar', Path('/usr/share/java/mars-mips/Mars.jar'),
+                  Path('/usr/share/java/Mars.jar'), Path('/usr/local/share/java/Mars.jar')]
+    return os.environ.get('MARS_JAR') or next((str(p) for p in candidatos if p.exists()), str(candidatos[0]))
+
+
+MARS = buscar_mars()
 JAVA = os.environ.get('JAVA', 'java')
 INICIO_DATOS = 0x2000
 

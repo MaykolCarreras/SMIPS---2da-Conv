@@ -13,7 +13,15 @@ import xml.etree.ElementTree as E
 
 HERE = Path(__file__).resolve().parent
 SALIDA = HERE.parent/'circuit/smips.circ'
-JAR = os.environ.get('LOGISIM_JAR', '/snap/logisim-evolution-snapcraft/current/jar/logisim-evolution.jar')
+def buscar_logisim():
+    candidatos = [Path('/snap/logisim-evolution-snapcraft/current/jar/logisim-evolution.jar'),
+                  Path('/usr/share/java/logisim-evolution/logisim-evolution.jar'),
+                  Path('/usr/share/java/logisim-evolution.jar'),
+                  Path('/usr/local/share/java/logisim-evolution.jar')]
+    return os.environ.get('LOGISIM_JAR') or next((str(p) for p in candidatos if p.exists()), str(candidatos[0]))
+
+
+JAR = buscar_logisim()
 JAVA = os.environ.get('JAVA', 'java')
 
 # Interfaz de la CPU: (nombre, ancho). Entradas a la izquierda, salidas a la derecha.

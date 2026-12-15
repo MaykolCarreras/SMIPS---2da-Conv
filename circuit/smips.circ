@@ -537,6 +537,428 @@
       <circ-port dir="out" pin="900,490" x="270" y="270"/>
       <circ-port dir="out" pin="900,540" x="270" y="310"/>
     </appear>
+    <comp lib="0" loc="(1250,1050)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MEM_RDATA"/>
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1320,1010)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_syscall"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,1030)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="WData_Src"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(1320,1070)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="RESET"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,1090)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,690)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="PC_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,710)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="PC_Source"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(1320,730)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="IR_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,750)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,770)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,790)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ALU_Out_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,810)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Reg_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,830)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Reg_dst"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(1320,850)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ALU_Src_A"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(1320,870)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ALU_Src_B"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(1320,890)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ALU_op"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(1320,910)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ext_sel"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,930)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="IorD"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,950)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="byte_op"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,970)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="byte_sign"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1320,990)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MDR_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1470,230)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="IR_op"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(1470,250)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="IR_funct"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(1540,770)" name="Tunnel">
+      <a name="label" val="zero"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1540,790)" name="Tunnel">
+      <a name="label" val="equal"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1540,810)" name="Tunnel">
+      <a name="label" val="v0_10"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1540,830)" name="Tunnel">
+      <a name="label" val="v0_11"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1540,850)" name="Tunnel">
+      <a name="label" val="IR_funct"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(1540,870)" name="Tunnel">
+      <a name="label" val="IR_op"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="6"/>
+    </comp>
+    <comp lib="0" loc="(1650,690)" name="Tunnel">
+      <a name="label" val="MEM_BE"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(1650,720)" name="Tunnel">
+      <a name="label" val="MEM_WDATA"/>
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1650,750)" name="Tunnel">
+      <a name="label" val="MEM_ADDR"/>
+      <a name="width" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1650,780)" name="Tunnel">
+      <a name="label" val="TTY_DATA"/>
+      <a name="width" val="7"/>
+    </comp>
+    <comp lib="0" loc="(1690,230)" name="Tunnel">
+      <a name="label" val="ALU_op"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(1690,250)" name="Tunnel">
+      <a name="label" val="waddr_sel"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(1690,270)" name="Tunnel">
+      <a name="label" val="ext_sel"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,290)" name="Tunnel">
+      <a name="label" val="is_load"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,310)" name="Tunnel">
+      <a name="label" val="is_store"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,330)" name="Tunnel">
+      <a name="label" val="is_r_type"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,350)" name="Tunnel">
+      <a name="label" val="is_imm"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,370)" name="Tunnel">
+      <a name="label" val="is_lui"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,390)" name="Tunnel">
+      <a name="label" val="is_j"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,410)" name="Tunnel">
+      <a name="label" val="is_jal"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,430)" name="Tunnel">
+      <a name="label" val="is_jr"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,450)" name="Tunnel">
+      <a name="label" val="is_beq"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,470)" name="Tunnel">
+      <a name="label" val="is_bne"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,490)" name="Tunnel">
+      <a name="label" val="is_shift"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,510)" name="Tunnel">
+      <a name="label" val="is_branch"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,530)" name="Tunnel">
+      <a name="label" val="is_syscall"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,550)" name="Tunnel">
+      <a name="label" val="illegal"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,570)" name="Tunnel">
+      <a name="label" val="byte_sign"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1690,590)" name="Tunnel">
+      <a name="label" val="byte_op"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,230)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_r_type"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,250)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_imm"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_lui"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,290)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_load"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,310)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_store"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,330)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_beq"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,350)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_bne"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,370)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_j"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,390)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_jal"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,410)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_jr"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,430)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_syscall"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,450)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="illegal"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,470)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ALU_op"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(1820,490)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="take"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,510)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="v0_10"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,530)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="v0_11"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,550)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="RESET"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1820,570)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1840,880)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_bne"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1840,900)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="equal"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1840,920)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="is_branch"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,230)" name="Tunnel">
+      <a name="label" val="IorD"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,250)" name="Tunnel">
+      <a name="label" val="ALU_Src_A"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(2040,270)" name="Tunnel">
+      <a name="label" val="ALU_Src_B"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="3"/>
+    </comp>
+    <comp lib="0" loc="(2040,290)" name="Tunnel">
+      <a name="label" val="RegDst"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(2040,310)" name="Tunnel">
+      <a name="label" val="WData_Src"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(2040,330)" name="Tunnel">
+      <a name="label" val="PC_Source"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(2040,350)" name="Tunnel">
+      <a name="label" val="IR_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,370)" name="Tunnel">
+      <a name="label" val="A_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,390)" name="Tunnel">
+      <a name="label" val="B_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,410)" name="Tunnel">
+      <a name="label" val="ALU_Out_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,430)" name="Tunnel">
+      <a name="label" val="MDR_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,450)" name="Tunnel">
+      <a name="label" val="Reg_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,470)" name="Tunnel">
+      <a name="label" val="PC_Write"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,490)" name="Tunnel">
+      <a name="label" val="MEM_WE"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,510)" name="Tunnel">
+      <a name="label" val="TTY_WE"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2040,530)" name="Tunnel">
+      <a name="label" val="HALT"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(2060,880)" name="Tunnel">
+      <a name="label" val="take"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
     <comp lib="0" loc="(230,140)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="label" val="CLK"/>
@@ -666,6 +1088,21 @@
     <comp lib="7" loc="(525,215)" name="Text">
       <a name="text" val="(Components to the right) ===&gt;"/>
     </comp>
+    <comp loc="(1540,690)" name="Datapath"/>
+    <comp loc="(1690,230)" name="Instruction_Decoder"/>
+    <comp loc="(2040,230)" name="Control_Unit"/>
+    <comp loc="(2060,880)" name="Branch_Control"/>
+    <wire from="(1250,1050)" to="(1320,1050)"/>
+    <wire from="(1540,690)" to="(1650,690)"/>
+    <wire from="(1540,710)" to="(1640,710)"/>
+    <wire from="(1540,730)" to="(1640,730)"/>
+    <wire from="(1540,750)" to="(1630,750)"/>
+    <wire from="(1630,750)" to="(1630,780)"/>
+    <wire from="(1630,780)" to="(1650,780)"/>
+    <wire from="(1640,710)" to="(1640,720)"/>
+    <wire from="(1640,720)" to="(1650,720)"/>
+    <wire from="(1640,730)" to="(1640,750)"/>
+    <wire from="(1640,750)" to="(1650,750)"/>
     <wire from="(230,140)" to="(250,140)"/>
     <wire from="(230,190)" to="(250,190)"/>
     <wire from="(230,240)" to="(250,240)"/>
@@ -676,580 +1113,6 @@
     <wire from="(880,440)" to="(900,440)"/>
     <wire from="(880,490)" to="(900,490)"/>
     <wire from="(880,540)" to="(900,540)"/>
-  </circuit>
-  <circuit name="Probe_Circuit">
-    <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="Probe_Circuit"/>
-    <a name="circuitnamedboxfixedsize" val="true"/>
-    <a name="simulationFrequency" val="1.0"/>
-    <comp lib="0" loc="(1090,1050)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="MEM_RDATA"/>
-      <a name="width" val="32"/>
-    </comp>
-    <comp lib="0" loc="(1160,1010)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_syscall"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,1030)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="WData_Src"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(1160,1070)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="RESET"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,1090)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="CLK"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,690)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="PC_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,710)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="PC_Source"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(1160,730)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="IR_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,750)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="A_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,770)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="B_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,790)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="ALU_Out_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,810)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="Reg_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,830)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="Reg_dst"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(1160,850)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="ALU_Src_A"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(1160,870)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="ALU_Src_B"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="3"/>
-    </comp>
-    <comp lib="0" loc="(1160,890)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="ALU_op"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="3"/>
-    </comp>
-    <comp lib="0" loc="(1160,910)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="ext_sel"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,930)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="IorD"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,950)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="byte_op"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,970)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="byte_sign"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1160,990)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="MDR_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1310,230)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="IR_op"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="6"/>
-    </comp>
-    <comp lib="0" loc="(1310,250)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="IR_funct"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="6"/>
-    </comp>
-    <comp lib="0" loc="(1380,770)" name="Tunnel">
-      <a name="label" val="zero"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1380,790)" name="Tunnel">
-      <a name="label" val="equal"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1380,810)" name="Tunnel">
-      <a name="label" val="v0_10"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1380,830)" name="Tunnel">
-      <a name="label" val="v0_11"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1380,850)" name="Tunnel">
-      <a name="label" val="IR_funct"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="6"/>
-    </comp>
-    <comp lib="0" loc="(1380,870)" name="Tunnel">
-      <a name="label" val="IR_op"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="6"/>
-    </comp>
-    <comp lib="0" loc="(1490,690)" name="Tunnel">
-      <a name="label" val="MEM_BE"/>
-      <a name="width" val="4"/>
-    </comp>
-    <comp lib="0" loc="(1490,720)" name="Tunnel">
-      <a name="label" val="MEM_WDATA"/>
-      <a name="width" val="32"/>
-    </comp>
-    <comp lib="0" loc="(1490,750)" name="Tunnel">
-      <a name="label" val="MEM_ADDR"/>
-      <a name="width" val="32"/>
-    </comp>
-    <comp lib="0" loc="(1490,780)" name="Tunnel">
-      <a name="label" val="TTY_DATA"/>
-      <a name="width" val="7"/>
-    </comp>
-    <comp lib="0" loc="(1530,230)" name="Tunnel">
-      <a name="label" val="ALU_op"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="3"/>
-    </comp>
-    <comp lib="0" loc="(1530,250)" name="Tunnel">
-      <a name="label" val="waddr_sel"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(1530,270)" name="Tunnel">
-      <a name="label" val="ext_sel"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,290)" name="Tunnel">
-      <a name="label" val="is_load"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,310)" name="Tunnel">
-      <a name="label" val="is_store"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,330)" name="Tunnel">
-      <a name="label" val="is_r_type"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,350)" name="Tunnel">
-      <a name="label" val="is_imm"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,370)" name="Tunnel">
-      <a name="label" val="is_lui"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,390)" name="Tunnel">
-      <a name="label" val="is_j"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,410)" name="Tunnel">
-      <a name="label" val="is_jal"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,430)" name="Tunnel">
-      <a name="label" val="is_jr"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,450)" name="Tunnel">
-      <a name="label" val="is_beq"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,470)" name="Tunnel">
-      <a name="label" val="is_bne"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,490)" name="Tunnel">
-      <a name="label" val="is_shift"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,510)" name="Tunnel">
-      <a name="label" val="is_branch"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,530)" name="Tunnel">
-      <a name="label" val="is_syscall"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,550)" name="Tunnel">
-      <a name="label" val="illegal"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,570)" name="Tunnel">
-      <a name="label" val="byte_sign"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1530,590)" name="Tunnel">
-      <a name="label" val="byte_op"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,230)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_r_type"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,250)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_imm"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,270)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_lui"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,290)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_load"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,310)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_store"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,330)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_beq"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,350)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_bne"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,370)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_j"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,390)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_jal"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,410)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_jr"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,430)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_syscall"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,450)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="illegal"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,470)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="ALU_op"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="3"/>
-    </comp>
-    <comp lib="0" loc="(1660,490)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="take"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,510)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="v0_10"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,530)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="v0_11"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,550)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="RESET"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1660,570)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="CLK"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1680,880)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_bne"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1680,900)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="equal"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1680,920)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="is_branch"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,230)" name="Tunnel">
-      <a name="label" val="IorD"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,250)" name="Tunnel">
-      <a name="label" val="ALU_Src_A"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(1880,270)" name="Tunnel">
-      <a name="label" val="ALU_Src_B"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="3"/>
-    </comp>
-    <comp lib="0" loc="(1880,290)" name="Tunnel">
-      <a name="label" val="RegDst"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(1880,310)" name="Tunnel">
-      <a name="label" val="WData_Src"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(1880,330)" name="Tunnel">
-      <a name="label" val="PC_Source"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(1880,350)" name="Tunnel">
-      <a name="label" val="IR_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,370)" name="Tunnel">
-      <a name="label" val="A_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,390)" name="Tunnel">
-      <a name="label" val="B_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,410)" name="Tunnel">
-      <a name="label" val="ALU_Out_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,430)" name="Tunnel">
-      <a name="label" val="MDR_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,450)" name="Tunnel">
-      <a name="label" val="Reg_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,470)" name="Tunnel">
-      <a name="label" val="PC_Write"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,490)" name="Tunnel">
-      <a name="label" val="MEM_WE"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,510)" name="Tunnel">
-      <a name="label" val="TTY_WE"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1880,530)" name="Tunnel">
-      <a name="label" val="HALT"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(1900,880)" name="Tunnel">
-      <a name="label" val="take"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(230,230)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="CLK"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-    </comp>
-    <comp lib="0" loc="(230,280)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="RESET"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-    </comp>
-    <comp lib="0" loc="(230,330)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="MEM_RDATA"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-      <a name="width" val="32"/>
-    </comp>
-    <comp lib="0" loc="(250,230)" name="Tunnel">
-      <a name="label" val="CLK"/>
-    </comp>
-    <comp lib="0" loc="(250,280)" name="Tunnel">
-      <a name="label" val="RESET"/>
-    </comp>
-    <comp lib="0" loc="(250,330)" name="Tunnel">
-      <a name="label" val="MEM_RDATA"/>
-      <a name="width" val="32"/>
-    </comp>
-    <comp lib="0" loc="(880,230)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="MEM_ADDR"/>
-      <a name="width" val="32"/>
-    </comp>
-    <comp lib="0" loc="(880,330)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="MEM_WDATA"/>
-      <a name="width" val="32"/>
-    </comp>
-    <comp lib="0" loc="(880,430)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="MEM_BE"/>
-      <a name="width" val="4"/>
-    </comp>
-    <comp lib="0" loc="(880,480)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="MEM_WE"/>
-    </comp>
-    <comp lib="0" loc="(880,530)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="TTY_DATA"/>
-      <a name="width" val="7"/>
-    </comp>
-    <comp lib="0" loc="(880,580)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="TTY_WE"/>
-    </comp>
-    <comp lib="0" loc="(880,630)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="HALT"/>
-    </comp>
-    <comp lib="0" loc="(900,230)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="MEM_ADDR"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-      <a name="labelloc" val="east"/>
-      <a name="type" val="output"/>
-      <a name="width" val="32"/>
-    </comp>
-    <comp lib="0" loc="(900,330)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="MEM_WDATA"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-      <a name="labelloc" val="east"/>
-      <a name="type" val="output"/>
-      <a name="width" val="32"/>
-    </comp>
-    <comp lib="0" loc="(900,430)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="MEM_BE"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-      <a name="labelloc" val="east"/>
-      <a name="type" val="output"/>
-      <a name="width" val="4"/>
-    </comp>
-    <comp lib="0" loc="(900,480)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="MEM_WE"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-      <a name="labelloc" val="east"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(900,530)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="TTY_DATA"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-      <a name="labelloc" val="east"/>
-      <a name="type" val="output"/>
-      <a name="width" val="7"/>
-    </comp>
-    <comp lib="0" loc="(900,580)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="TTY_WE"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-      <a name="labelloc" val="east"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(900,630)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="HALT"/>
-      <a name="labelfont" val="SansSerif plain 12"/>
-      <a name="labelloc" val="east"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="7" loc="(525,305)" name="Text">
-      <a name="text" val="(Components to the right) ===&gt;"/>
-    </comp>
-    <comp loc="(1380,690)" name="Datapath"/>
-    <comp loc="(1530,230)" name="Instruction_Decoder"/>
-    <comp loc="(1880,230)" name="Control_Unit"/>
-    <comp loc="(1900,880)" name="Branch_Control"/>
-    <wire from="(1090,1050)" to="(1160,1050)"/>
-    <wire from="(1380,690)" to="(1490,690)"/>
-    <wire from="(1380,710)" to="(1480,710)"/>
-    <wire from="(1380,730)" to="(1480,730)"/>
-    <wire from="(1380,750)" to="(1470,750)"/>
-    <wire from="(1470,750)" to="(1470,780)"/>
-    <wire from="(1470,780)" to="(1490,780)"/>
-    <wire from="(1480,710)" to="(1480,720)"/>
-    <wire from="(1480,720)" to="(1490,720)"/>
-    <wire from="(1480,730)" to="(1480,750)"/>
-    <wire from="(1480,750)" to="(1490,750)"/>
-    <wire from="(230,230)" to="(250,230)"/>
-    <wire from="(230,280)" to="(250,280)"/>
-    <wire from="(230,330)" to="(250,330)"/>
-    <wire from="(880,230)" to="(900,230)"/>
-    <wire from="(880,330)" to="(900,330)"/>
-    <wire from="(880,430)" to="(900,430)"/>
-    <wire from="(880,480)" to="(900,480)"/>
-    <wire from="(880,530)" to="(900,530)"/>
-    <wire from="(880,580)" to="(900,580)"/>
-    <wire from="(880,630)" to="(900,630)"/>
   </circuit>
   <circuit name="Control_Unit">
     <a name="appearance" val="logisim_evolution"/>
@@ -1776,11 +1639,10 @@
       <a name="width" val="3"/>
     </comp>
     <comp lib="0" loc="(1810,1470)" name="Constant">
-      <a name="value" val="0x3"/>
+      <a name="value" val="0x0"/>
       <a name="width" val="2"/>
     </comp>
     <comp lib="0" loc="(1810,1490)" name="Constant">
-      <a name="value" val="0x2"/>
       <a name="width" val="2"/>
     </comp>
     <comp lib="0" loc="(1820,1500)" name="Tunnel">
@@ -1815,6 +1677,7 @@
       <a name="labelfont" val="SansSerif bold 10"/>
     </comp>
     <comp lib="0" loc="(1870,1500)" name="Constant">
+      <a name="value" val="0x3"/>
       <a name="width" val="2"/>
     </comp>
     <comp lib="0" loc="(1890,2230)" name="Tunnel">
@@ -1850,7 +1713,7 @@
       <a name="width" val="3"/>
     </comp>
     <comp lib="0" loc="(1940,1510)" name="Constant">
-      <a name="value" val="0x0"/>
+      <a name="value" val="0x2"/>
       <a name="width" val="2"/>
     </comp>
     <comp lib="0" loc="(1950,1150)" name="Tunnel">
@@ -2909,6 +2772,9 @@
     </comp>
     <comp lib="7" loc="(1560,1750)" name="Text">
       <a name="text" val="ALU_B_Source"/>
+    </comp>
+    <comp lib="7" loc="(1887,1446)" name="Text">
+      <a name="text" val="Fixed WData_src"/>
     </comp>
     <comp lib="7" loc="(205,600)" name="Text">
       <a name="text" val="tty data parece que no"/>
@@ -4684,6 +4550,11 @@
       <a name="label" val="MDR_Write"/>
       <a name="labelfont" val="SansSerif bold 10"/>
     </comp>
+    <comp lib="0" loc="(1040,1020)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="RESET"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
     <comp lib="0" loc="(1040,1420)" name="Tunnel">
       <a name="label" val="byte_unext"/>
       <a name="labelfont" val="SansSerif bold 10"/>
@@ -4712,7 +4583,7 @@
     </comp>
     <comp lib="0" loc="(1060,630)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="ALU_out"/>
+      <a name="label" val="ALU_Out"/>
       <a name="labelfont" val="SansSerif bold 10"/>
       <a name="width" val="32"/>
     </comp>
@@ -4751,7 +4622,7 @@
     </comp>
     <comp lib="0" loc="(1140,2360)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="lui"/>
+      <a name="label" val="lui_value"/>
       <a name="labelfont" val="SansSerif bold 10"/>
       <a name="width" val="32"/>
     </comp>
@@ -4811,7 +4682,7 @@
     </comp>
     <comp lib="0" loc="(1290,2330)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="ALU_out"/>
+      <a name="label" val="ALU_result"/>
       <a name="labelfont" val="SansSerif bold 10"/>
       <a name="width" val="32"/>
     </comp>
@@ -4845,11 +4716,21 @@
       <a name="labelfont" val="SansSerif bold 10"/>
       <a name="width" val="2"/>
     </comp>
+    <comp lib="0" loc="(1330,1480)" name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="16"/>
+    </comp>
     <comp lib="0" loc="(1330,2400)" name="Tunnel">
       <a name="facing" val="north"/>
       <a name="label" val="Write_Data_Src"/>
       <a name="labelfont" val="SansSerif bold 10"/>
       <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(1340,1510)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="IR_imm"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="16"/>
     </comp>
     <comp lib="0" loc="(1340,2000)" name="Tunnel">
       <a name="label" val="rs_eff"/>
@@ -4880,6 +4761,46 @@
       <a name="facing" val="east"/>
       <a name="label" val="PC_Write"/>
       <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
+    <comp lib="0" loc="(1370,1470)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="0"/>
+      <a name="bit11" val="0"/>
+      <a name="bit12" val="0"/>
+      <a name="bit13" val="0"/>
+      <a name="bit14" val="0"/>
+      <a name="bit15" val="0"/>
+      <a name="bit16" val="1"/>
+      <a name="bit17" val="1"/>
+      <a name="bit18" val="1"/>
+      <a name="bit19" val="1"/>
+      <a name="bit2" val="0"/>
+      <a name="bit20" val="1"/>
+      <a name="bit21" val="1"/>
+      <a name="bit22" val="1"/>
+      <a name="bit23" val="1"/>
+      <a name="bit24" val="1"/>
+      <a name="bit25" val="1"/>
+      <a name="bit26" val="1"/>
+      <a name="bit27" val="1"/>
+      <a name="bit28" val="1"/>
+      <a name="bit29" val="1"/>
+      <a name="bit3" val="0"/>
+      <a name="bit30" val="1"/>
+      <a name="bit31" val="1"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="0"/>
+      <a name="bit9" val="0"/>
+      <a name="facing" val="west"/>
+      <a name="incoming" val="32"/>
+    </comp>
+    <comp lib="0" loc="(1370,1470)" name="Tunnel">
+      <a name="label" val="lui_value"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="32"/>
     </comp>
     <comp lib="0" loc="(1400,410)" name="Tunnel">
       <a name="facing" val="north"/>
@@ -6253,6 +6174,9 @@
     <comp lib="7" loc="(1125,585)" name="Text">
       <a name="text" val="-- MEM_ADDR Source --"/>
     </comp>
+    <comp lib="7" loc="(1138,2398)" name="Text">
+      <a name="text" val="cambie alu out por alu result cuidado"/>
+    </comp>
     <comp lib="7" loc="(1215,185)" name="Text">
       <a name="text" val="-- PC Unit --"/>
     </comp>
@@ -6395,9 +6319,12 @@
     <wire from="(1310,2020)" to="(1310,2030)"/>
     <wire from="(1310,2130)" to="(1310,2140)"/>
     <wire from="(1320,2240)" to="(1320,2270)"/>
+    <wire from="(1330,1480)" to="(1350,1480)"/>
     <wire from="(1330,2000)" to="(1340,2000)"/>
     <wire from="(1330,2110)" to="(1340,2110)"/>
     <wire from="(1330,2370)" to="(1330,2400)"/>
+    <wire from="(1340,1490)" to="(1340,1510)"/>
+    <wire from="(1340,1490)" to="(1350,1490)"/>
     <wire from="(1340,2220)" to="(1350,2220)"/>
     <wire from="(1350,2350)" to="(1360,2350)"/>
     <wire from="(1350,380)" to="(1370,380)"/>

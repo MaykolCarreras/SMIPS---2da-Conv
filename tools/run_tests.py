@@ -15,8 +15,26 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parent.parent
 HERE = ROOT/'tools'
-JAR = os.environ.get('LOGISIM_JAR', '/snap/logisim-evolution-snapcraft/current/jar/logisim-evolution.jar')
-MARS = os.environ.get('MARS_JAR', str(Path.home()/'Apps/mars/Mars4_5.jar'))
+
+
+def buscar_logisim():
+    candidatos = [Path('/snap/logisim-evolution-snapcraft/current/jar/logisim-evolution.jar'),
+                  Path('/usr/share/java/logisim-evolution/logisim-evolution.jar'),
+                  Path('/usr/share/java/logisim-evolution.jar'),
+                  Path('/usr/local/share/java/logisim-evolution.jar')]
+    return os.environ.get('LOGISIM_JAR') or next((str(p) for p in candidatos if p.exists()), str(candidatos[0]))
+
+
+JAR = buscar_logisim()
+
+
+def buscar_mars():
+    candidatos = [Path.home()/'Apps/mars/Mars4_5.jar', Path('/usr/share/java/mars-mips/Mars.jar'),
+                  Path('/usr/share/java/Mars.jar'), Path('/usr/local/share/java/Mars.jar')]
+    return os.environ.get('MARS_JAR') or next((str(p) for p in candidatos if p.exists()), str(candidatos[0]))
+
+
+MARS = buscar_mars()
 JAVA = os.environ.get('JAVA', 'java')
 CICLOS_MAX = 60000  # con 4-5 ciclos por instruccion, el programa mas largo usa unos 8000
 
