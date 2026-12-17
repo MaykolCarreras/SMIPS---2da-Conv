@@ -1852,6 +1852,11 @@
     <comp lib="0" loc="(2080,1330)" name="Constant">
       <a name="width" val="2"/>
     </comp>
+    <comp lib="0" loc="(2080,1990)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="is_imm"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+    </comp>
     <comp lib="0" loc="(2090,1340)" name="Tunnel">
       <a name="facing" val="north"/>
       <a name="label" val="S5"/>
@@ -1859,10 +1864,6 @@
     </comp>
     <comp lib="0" loc="(2100,1950)" name="Tunnel">
       <a name="label" val="S6"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-    </comp>
-    <comp lib="0" loc="(2100,1970)" name="Tunnel">
-      <a name="label" val="is_imm"/>
       <a name="labelfont" val="SansSerif bold 10"/>
     </comp>
     <comp lib="0" loc="(2120,2060)" name="Constant">
@@ -3261,8 +3262,7 @@
     <wire from="(2060,1780)" to="(2070,1780)"/>
     <wire from="(2070,1900)" to="(2070,1970)"/>
     <wire from="(2080,1860)" to="(2080,1870)"/>
-    <wire from="(2080,1900)" to="(2080,1970)"/>
-    <wire from="(2080,1970)" to="(2100,1970)"/>
+    <wire from="(2080,1900)" to="(2080,1990)"/>
     <wire from="(2090,1900)" to="(2090,1950)"/>
     <wire from="(2090,1950)" to="(2100,1950)"/>
     <wire from="(2110,1320)" to="(2140,1320)"/>
