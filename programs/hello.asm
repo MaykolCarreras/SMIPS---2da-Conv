@@ -3,7 +3,7 @@
 msg:    .asciiz "Hola, S-MIPS"
 
         .text
-main:   la   $s0, msg
+main:   la   $s0, msg # lui y ori
 bucle:  lbu  $a0, 0($s0)
         beq  $a0, $zero, fin
         addi $v0, $zero, 11      # imprimir caracter
